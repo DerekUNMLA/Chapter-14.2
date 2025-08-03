@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌺 Build Your Own Protection Racket</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f8f5;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #2a7f62;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #2f4f4f;
+    }
+
+    input[type="text"], textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #2a7f62;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #256e55;
+    }
+
+    .result {
+      margin-top: 30px;
+      background: #e9f7ef;
+      padding: 15px;
+      border-left: 5px solid #2a7f62;
+      border-radius: 8px;
+    }
+
+    .reset {
+      background: #aaa;
+      margin-left: 10px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌺 Build Your Own Protection Racket</h1>
+    <p style="text-align:center;">Invent a new plant species and explain how it could form a mutualistic relationship that might lead to speciation.</p>
+
+    <label for="plantName">🌱 New Plant Species Name:</label>
+    <input type="text" id="plantName" placeholder="e.g., Thornblossom vine">
+
+    <label for="defense">🛡️ Defense Mechanism:</label>
+    <input type="text" id="defense" placeholder="e.g., Releases sticky sap when touched">
+
+    <label for="insect">🐜 Mutualistic Insect:</label>
+    <input type="text" id="insect" placeholder="e.g., Stickywing wasp">
+
+    <label for="habitat">🌍 Habitat:</label>
+    <input type="text" id="habitat" placeholder="e.g., Cloud forests of South America">
+
+    <label for="speciation">🧬 How could this lead to speciation?</label>
+    <textarea id="speciation" rows="4" placeholder="e.g., Over time, the wasp population becomes highly specialized to this plant..."></textarea>
+
+    <button onclick="generateStory()">✨ Generate My Protection Racket</button>
+    <button class="reset" onclick="resetForm()">🔁 Reset</button>
+
+    <div class="result" id="result" style="display: none;"></div>
+  </div>
+
+  <script>
+    function generateStory() {
+      const plant = document.getElementById('plantName').value.trim();
+      const defense = document.getElementById('defense').value.trim();
+      const insect = document.getElementById('insect').value.trim();
+      const habitat = document.getElementById('habitat').value.trim();
+      const speciation = document.getElementById('speciation').value.trim();
+
+      if (!plant || !defense || !insect || !habitat || !speciation) {
+        alert("Please fill out all fields to generate your scenario.");
+        return;
+      }
+
+      const story = `
+        <h2>🌿 The Story of <em>${plant}</em></h2>
+        <p><strong>Defense Mechanism:</strong> ${defense}</p>
+        <p><strong>Mutualistic Insect:</strong> ${insect}</p>
+        <p><strong>Habitat:</strong> ${habitat}</p>
+        <p><strong>Speciation Scenario:</strong> ${speciation}</p>
+        <p><em>Great job building a mutualistic relationship that could drive evolution!</em></p>
+      `;
+
+      const resultDiv = document.getElementById('result');
+      resultDiv.innerHTML = story;
+      resultDiv.style.display = 'block';
+    }
+
+    function resetForm() {
+      document.getElementById('plantName').value = '';
+      document.getElementById('defense').value = '';
+      document.getElementById('insect').value = '';
+      document.getElementById('habitat').value = '';
+      document.getElementById('speciation').value = '';
+      document.getElementById('result').style.display = 'none';
+      document.getElementById('result').innerHTML = '';
+    }
+  </script>
+
+
+
+</body></html>
